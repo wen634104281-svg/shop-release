@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.2",
-  "versionCode": 134,
-  "size": "10.26 MB",
-  "file": "shouzhi-1.4.2-134.apk",
-  "sha256": "683470b5ae384d39acd72324fb84570088e6b34fb0b01637fb5239743e35b916",
-  "notes": "同步加口令：多人可共用一本账；扫码自动带口令"
+    "versionName":  "1.4.3",
+    "versionCode":  135,
+    "size":  "10.26 MB",
+    "file":  "shouzhi-1.4.3-135.apk",
+    "sha256":  "5625f554682c01eb59097af7dd9ba4cccd164b53f47fc856823ad3f6d0fee761",
+    "notes":  "修复设置页「填口令/改口令」点了没反应（弹窗被套在地址弹窗里）"
 }
