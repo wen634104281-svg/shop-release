@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.0",
+  "versionName": "1.4.1",
   "size": "69.58 MB",
-  "file": "shopdesk-1.4.0.zip",
-  "parts": ["shopdesk-1.4.0.zip"],
-  "sha256": "ccaf4d769b38ec02d3cc68e5d38fa572cdc3b8ffb9e0689de111b3ba647e0bd0",
-  "notes": "1. 采购台账新增分类列与分类筛选，未分类可一键归类; 2. 导出带分类列; 3. 同步用 upsert 合并，旧版手机上传不会清掉新字段"
+  "file": "shopdesk-1.4.1.zip",
+  "parts": ["shopdesk-1.4.1.zip"],
+  "sha256": "80c99848018648602117cb010054ed57c8afd8f563dff42922b5c29dd6ad0742",
+  "notes": "1. 更新器重写：清单/安装包多线路（gh-proxy->raw->ghproxy.net->jsDelivr），不再被 jsDelivr 403 卡住; 2. 下载带进度条，不再卡死界面; 3. 先解压到暂存再覆盖，旧 exe 被占用也不会出现混装; 4. 下载校验 sha256，失败写 data\\update.log 看得见原因; 5. 采购台账新增分类列/分类筛选/一键归类"
 }
