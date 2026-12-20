@@ -1,8 +1,8 @@
 {
-  "versionName": "1.2.9",
-  "versionCode": 129,
+  "versionName": "1.3.0",
+  "versionCode": 130,
   "size": "10.26 MB",
-  "file": "shouzhi-1.2.9-129.apk",
-  "sha256": "74c7b548d51899b664636606cf500d5bc7eaf8d0f7c4b565300aa3de3d4821ea",
-  "notes": "1. 修复 5G/移动网络下点更新提示「Unable to resolve host raw.githubusercontent.com」下载失败的问题：新增 gh-proxy、ghproxy.net、jsDelivr 多条镜像线路\n2. 下载完自动按 sha256 校验安装包，坏包/半包会换线路重下\n3. 其余功能与上一版一致，账本数据保留"
+  "file": "shouzhi-1.3.0-130.apk",
+  "sha256": "944eb2f86b9622e6fa964c417d85c18c297a081d2fc7239989a0aac4249685db",
+  "notes": "1.3.0 测试版：验证移动数据下能收到更新提示并完成下载"
 }
