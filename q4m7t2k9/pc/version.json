@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.3",
+  "versionName": "1.4.4",
   "size": "69.59 MB",
-  "file": "shopdesk-1.4.3.zip",
-  "parts": ["shopdesk-1.4.3.zip"],
-  "sha256": "97c44d64621d386d37108d172f956e8108a484898ac918faf782f2c73b392184",
-  "notes": "同步口令：设置页可看/复制/换口令，二维码带口令，多人可写同一本账"
+  "file": "shopdesk-1.4.4.zip",
+  "parts": ["shopdesk-1.4.4.zip"],
+  "sha256": "5d29879846039867d07a948a1a65fc3d7d140558197cd8d559b11cd91faecdce",
+  "notes": "自动更新：启动即查、每2小时再查，下载可断点续传，卡住自动换线路；下载好倒计时自动重启安装"
 }
