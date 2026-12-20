@@ -1,8 +1,8 @@
 {
-  "versionName": "1.3.0",
-  "versionCode": 130,
+  "versionName": "1.3.1",
+  "versionCode": 131,
   "size": "10.26 MB",
-  "file": "shouzhi-1.3.0-130.apk",
-  "sha256": "0f4b58e67fbcf5e746956acef3aa51e6b7c0a4b331603ba53c1b5e58cda1ed4e",
-  "notes": "1. 修复本月每日收支柱状图空白；2. 记支出可勾选采购预支，成本不再重复计；3. 发货记录按店铺归并修复"
+  "file": "shouzhi-1.3.1-131.apk",
+  "sha256": "e7664f0bc3ab31434ea00010c91a547ea12695c340b7c22f94a8bcf789421ee1",
+  "notes": "1. 本月每日收支柱状图不再空白；2. 采购成本直接取采购账本，预支不重复扣；3. 记支出可勾选「采购预支」；4. 发货记录按店铺归并修复"
 }
