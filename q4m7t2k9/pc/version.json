@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.1",
+  "versionName": "1.4.2",
   "size": "69.58 MB",
-  "file": "shopdesk-1.4.1.zip",
-  "parts": ["shopdesk-1.4.1.zip"],
-  "sha256": "80c99848018648602117cb010054ed57c8afd8f563dff42922b5c29dd6ad0742",
-  "notes": "1. 更新器重写：清单/安装包多线路（gh-proxy->raw->ghproxy.net->jsDelivr），不再被 jsDelivr 403 卡住; 2. 下载带进度条，不再卡死界面; 3. 先解压到暂存再覆盖，旧 exe 被占用也不会出现混装; 4. 下载校验 sha256，失败写 data\\update.log 看得见原因; 5. 采购台账新增分类列/分类筛选/一键归类"
+  "file": "shopdesk-1.4.2.zip",
+  "parts": ["shopdesk-1.4.2.zip"],
+  "sha256": "97f8dd78429a725733ca4ea89cfe057774a59542cb332c1708e6f736c66ef521",
+  "notes": "1. 支出结构环形图并入采购账本净采购（按分类显示 采购·手机壳 等），不再只有手工支出; 2. 更新器多线路下载（gh-proxy 优先）+ 进度条 + 暂存解压覆盖; 3. 采购台账分类列/筛选/一键归类"
 }
