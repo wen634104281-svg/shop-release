@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.0",
-  "versionCode": 132,
-  "size": "10.31 MB",
-  "file": "caigou-1.4.0-132.apk",
-  "sha256": "c656f860e2f97a061d9de87afb11feca59c7eafd69f4110c626c2291c99c33db",
-  "notes": "1. 采购单新增分类（手机壳/钢化膜/包装耗材/配件/运费/其他），列表可按分类筛选; 2. 首页新增本月分类构成; 3. 多商品同档口录入每行可单独选分类; 4. 修每日采购图显示"
+  "versionName": "1.4.1",
+  "versionCode": 133,
+  "size": "10.32 MB",
+  "file": "caigou-1.4.1-133.apk",
+  "sha256": "157ca9dcd9efbed2245eb209ab8a47e3e6fdf6efca1825aaa65e094408ab1e42",
+  "notes": "同步加口令：多人可共用一本账；扫码自动带口令"
 }
