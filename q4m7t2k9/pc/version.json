@@ -1,8 +1,8 @@
 {
-  "versionName": "1.4.4",
-  "size": "69.59 MB",
-  "file": "shopdesk-1.4.4.zip",
-  "parts": ["shopdesk-1.4.4.zip"],
-  "sha256": "5d29879846039867d07a948a1a65fc3d7d140558197cd8d559b11cd91faecdce",
-  "notes": "自动更新：启动即查、每2小时再查，下载可断点续传，卡住自动换线路；下载好倒计时自动重启安装"
+  "versionName": "1.4.5",
+  "size": "69.60 MB",
+  "file": "shopdesk-1.4.5.zip",
+  "parts": ["shopdesk-1.4.5.zip"],
+  "sha256": "dd35a2bddc1a513ece491f5d587b93e7380590d92f0b1619d19d0361ae3ccd5d",
+  "notes": "自动更新：启动即查、每2小时再查；下载断点续传、卡住自动换线路；清单取各线路最高版本，镜像缓存旧清单也不会更错"
 }
