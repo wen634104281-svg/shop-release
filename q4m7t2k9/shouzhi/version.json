@@ -1,8 +1,8 @@
 {
-    "versionName": "1.4.4",
-    "versionCode": 136,
-    "size": "10.26 MB",
-    "file": "shouzhi-1.4.4-136.apk",
-    "sha256": "1d0393c7bd8fa89cf08de21382ad03e231af706b2a0a7d8f5180839729c54804",
-    "notes": "同步修复：强制不走手机代理（Clash/VPN 开着也能连电脑），支持多个电脑地址自动切换，主地址不通会换备用地址或局域网重找"
+    "versionName": "1.4.5",
+    "versionCode": 137,
+    "size": "10.28 MB",
+    "file": "shouzhi-1.4.5-137.apk",
+    "sha256": "33871104402c55ccd956dc99f3f128ff4eafd70c284e5db40bd66f275eaf50f2",
+    "notes": "同步修复：增量没拉到但电脑上有数据时，自动补一次全量拉取并按时间合并（换电脑/水位跑偏也能自愈）"
 }

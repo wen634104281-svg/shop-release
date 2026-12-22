@@ -1,8 +1,10 @@
 {
-  "versionName": "1.4.5",
-  "size": "69.60 MB",
-  "file": "shopdesk-1.4.5.zip",
-  "parts": ["shopdesk-1.4.5.zip"],
-  "sha256": "dd35a2bddc1a513ece491f5d587b93e7380590d92f0b1619d19d0361ae3ccd5d",
-  "notes": "自动更新：启动即查、每2小时再查；下载断点续传、卡住自动换线路；清单取各线路最高版本，镜像缓存旧清单也不会更错"
+  "versionName": "1.4.6",
+  "size": "28.36 MB",
+  "file": "shopdesk-1.4.6.zip",
+  "parts": [
+    "shopdesk-1.4.6.zip"
+  ],
+  "sha256": "9e56d6fb86b4ddc3d75558e578ff62bdacf9e1c54ede2017eda7f2b924852c35",
+  "notes": "设置页二维码同时带局域网+Tailscale 两个地址，手机扫一次回家/在外都能连；自动更新启动即查、每2小时再查、断点续传换线路"
 }
