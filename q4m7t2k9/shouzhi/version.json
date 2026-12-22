@@ -1,8 +1,8 @@
 {
-    "versionName":  "1.4.3",
-    "versionCode":  135,
-    "size":  "10.26 MB",
-    "file":  "shouzhi-1.4.3-135.apk",
-    "sha256":  "5625f554682c01eb59097af7dd9ba4cccd164b53f47fc856823ad3f6d0fee761",
-    "notes":  "修复设置页「填口令/改口令」点了没反应（弹窗被套在地址弹窗里）"
+    "versionName": "1.4.4",
+    "versionCode": 136,
+    "size": "10.26 MB",
+    "file": "shouzhi-1.4.4-136.apk",
+    "sha256": "1d0393c7bd8fa89cf08de21382ad03e231af706b2a0a7d8f5180839729c54804",
+    "notes": "同步修复：强制不走手机代理（Clash/VPN 开着也能连电脑），支持多个电脑地址自动切换，主地址不通会换备用地址或局域网重找"
 }

@@ -1,8 +1,8 @@
 {
-    "versionName": "1.4.3",
-    "versionCode": 135,
+    "versionName": "1.4.4",
+    "versionCode": 136,
     "size": "10.32 MB",
-    "file": "caigou-1.4.3-135.apk",
-    "sha256": "eba75e0ce4d94a25ddbb89506469373fb66ea113a3acf3c9e4b1948ecb138bed",
-    "notes": "修复「明细」页闪退：老数据里分类既有空值又有空串，都被算成「未分类」，分类筛选条出现重复项导致崩溃"
+    "file": "caigou-1.4.4-136.apk",
+    "sha256": "7b7927f59221f64300ce941362fd0284ce3216ca6bea510a26ed60095cc46236",
+    "notes": "同步修复：强制不走手机代理，支持多个电脑地址自动切换（另含明细页闪退修复）"
 }
